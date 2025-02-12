@@ -1,3 +1,3 @@
 Santiago Navarro Cuy 
-Nicolas Triana Sustachan
+Nicholas Triana Sutachan
 Juan Pablo Aponte Veloza
