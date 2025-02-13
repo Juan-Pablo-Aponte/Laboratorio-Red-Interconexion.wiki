@@ -6,4 +6,4 @@ Topologías de red:topologías de red, como estrella, bus, anillo y malla, y dec
 
 Arquitecturas y servicios: DNS (Sistema de nombres de dominio) y DHCP (Protocolo de configuración dinámica de host).
 
-Protocolos y modelos:Protocolos como TCP/IP y el modelo OSI en la comunicación de datos y la navegación por la red.
+Protocolos y modelos:Protocolos como TCP/IP en la comunicación de datos y la navegación por la red.
