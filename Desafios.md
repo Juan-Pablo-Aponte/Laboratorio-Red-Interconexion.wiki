@@ -1,1 +1,1 @@
-Welcome to the Laboratorio-Red-Interconexion wiki!
+Los desafíos de este laboratorio fueron surgiendo a medida de que se avanzaba en su realización, el primer desafío fue determinar que dispositivos serian los elementos a usar en la red de interconexión 
