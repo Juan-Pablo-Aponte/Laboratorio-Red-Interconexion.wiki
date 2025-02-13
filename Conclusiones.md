@@ -1,0 +1,1 @@
+se concluye que
