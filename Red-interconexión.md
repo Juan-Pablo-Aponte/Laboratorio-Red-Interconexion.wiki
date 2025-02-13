@@ -1,5 +1,5 @@
-#los elementos de la red son los dispositivos físicos que pertenecen al conjunto de redes interconectadas en este laboratorio y se van a nombrar en relación a la red que pertenecen:<br>
-<br>## -Red Lan Hogar:  
+los elementos de la red son los dispositivos físicos que pertenecen al conjunto de redes interconectadas en este laboratorio y se van a nombrar en relación a la red que pertenecen:<br>
+<br>**-Red Lan Hogar:**  
 -nodos Periféricos: computador personal, computador portátil, teléfono inteligente 1, teléfono inteligente 2 y teléfono inteligente 3.<br>
 ![image](https://github.com/user-attachments/assets/701e439b-f1cd-43e5-b17d-634c0155f2ad)
 <br>-nodo central: router inalámbrico de banda ancha WRT300N que es un dispositivo que funciona como un punto de acceso, un conmutador y un ruteador.<br>
