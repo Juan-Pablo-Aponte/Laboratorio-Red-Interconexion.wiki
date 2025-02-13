@@ -10,7 +10,7 @@ Se escogió conexión inalámbrica para los células y el laptop ya que son disp
 El computador personal se conecto con cable ya que su libertad de movimiento no es una ventaja para este tipo de computadores como si lo pueden ser una velocidad de conexión mas estable y rápida porque el cable evita interferencias externas como paredes u otros dispositivos. 
 
 Topologías de red: topologías de red, como estrella, bus, anillo y malla, y decida la topología más adecuada para el escenario dado.<br>
-**Topología Red Lan Hogar:**Se escogió una topología de estrella como mas adecuada para la red Lan del hogar ya que cada nodo final esta conectado a un dispositivo centralizado que seria el router el cual distribuye los datos a donde sea necesario ya se de forma inalambrica o por cable
+****Topología Red Lan Hogar:****Se escogió una topología de estrella como mas adecuada para la red Lan del hogar ya que cada nodo final esta conectado a un dispositivo centralizado que seria el router el cual distribuye los datos a donde sea necesario ya se de forma inalambrica o por cable
 
 Arquitecturas y servicios: DNS (Sistema de nombres de dominio) y DHCP (Protocolo de configuración dinámica de host).
 El protocolo de DHCP lo brinda el router del hogar 
