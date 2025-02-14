@@ -26,6 +26,8 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 ![image](https://github.com/user-attachments/assets/3436e9b9-e048-4b63-817e-43bcd5b82514)<br>
 
 ## Arquitecturas y servicios
+![Captura de pantalla 2025-02-13 195052](https://github.com/user-attachments/assets/f861ec3e-5c57-4731-97cd-afd505c2c80d)
+
 ### DNS (Sistema de nombres de dominio) 
 ### DHCP (Protocolo de configuración dinámica de host).
  
