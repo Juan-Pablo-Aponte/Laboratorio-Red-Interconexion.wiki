@@ -20,7 +20,12 @@ El computador personal se conecto con cable ya que su libertad de movimiento no 
 **Topología Red Lan Hogar:** Se escogió una topología de estrella como mas adecuada ya que cada nodo final esta conectado al dispositivo centralizado que seria el router encargado de distribuir los datos a donde sea necesario ya sea de forma inalámbrica o por cable, finalmente este router es el puente para acceder a internet.
 ![image](https://github.com/user-attachments/assets/e1bf2512-a9b4-4606-bbc5-d1f2bfb15c9a)
 ### Red Lan Oficina Netflix:  
+<br> Para Implementar el servicio de netflix se estableció una oficina que funciona a distancia de la casa de Anita la cual contiene tres servidores
+donde el servidor web contiene la pagina web de netflix y todos su servicios, el servidor DNS permite que el cliente pueda acceder a netflix por su nombre sin saber su dirección ip  y el servidor DHCP asigna una dirección ip dinámicamente a cada nodo final de la casa de Anita que quiera acceder a la red. Adicionalmente se usa un switch en esta red para que maneje los dominios de colisión que pueden generar los servidores y genera un único dominio de colisión que se le envía al router para que los servidores puedan acceder a internet.
 <br>**Topología Red Lan Oficina Netflix:**<br>
+Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
+![image](https://github.com/user-attachments/assets/3436e9b9-e048-4b63-817e-43bcd5b82514)<br>
+
 Arquitecturas y servicios: DNS (Sistema de nombres de dominio) y DHCP (Protocolo de configuración dinámica de host).
  
 
