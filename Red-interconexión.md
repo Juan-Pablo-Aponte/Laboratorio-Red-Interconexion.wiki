@@ -25,7 +25,9 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 <br>**Topología Red Lan Oficina Netflix:** Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
 ![image](https://github.com/user-attachments/assets/3436e9b9-e048-4b63-817e-43bcd5b82514)<br>
 
-##Arquitecturas y servicios: DNS (Sistema de nombres de dominio) y DHCP (Protocolo de configuración dinámica de host).
+## Arquitecturas y servicios
+### DNS (Sistema de nombres de dominio) 
+### DHCP (Protocolo de configuración dinámica de host).
  
 
 Protocolos y modelos:Protocolos como TCP/IP en la comunicación de datos y la navegación por la red.
