@@ -1,11 +1,11 @@
 ## Elementos para cada red 
 ### Red Lan Hogar:  
-**nodos Periféricos:** computador personal, computador portátil, teléfono inteligente 0, teléfono inteligente 1 y teléfono inteligente 2.<br>\
+**nodos periféricos:** computador personal, computador portátil, teléfono inteligente 0, teléfono inteligente 1 y teléfono inteligente 2.<br>\
 ![image](https://github.com/user-attachments/assets/d6ab9fb8-3956-4125-a327-28311fe8221d)
 **<br>nodo central:** router inalámbrico de banda ancha WRT300N que es un dispositivo que funciona como gateway,un punto de acceso, un conmutador y un ruteador.<br>
 ![image](https://github.com/user-attachments/assets/fe3a97a9-e966-42ce-a123-0519bdac649a)<br>
 ### Red Lan Oficina Netflix: 
-**nodos Periféricos:** servidor web, servidor DNS y servidor DCHP<br>
+**nodos periféricos:** servidor web, servidor DNS y servidor DCHP<br>
 ![image](https://github.com/user-attachments/assets/174cb726-ab4c-4872-954b-a4a70ec9af98)<br>
 **nodo central:** Switch ethernet 2960 que es un dispositivo conmutador independiente de configuración fija del cual se usa su conectividad Fast Ethernet.<br>
 ![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
@@ -22,7 +22,7 @@ El computador personal se conecto con cable ya que su libertad de movimiento no 
 ### Red Lan Oficina Netflix:  
 <br>**Topología Red Lan Oficina Netflix:**<br>
 Arquitecturas y servicios: DNS (Sistema de nombres de dominio) y DHCP (Protocolo de configuración dinámica de host).
-El protocolo de DHCP lo brinda el router del hogar 
+ 
 
 Protocolos y modelos:Protocolos como TCP/IP en la comunicación de datos y la navegación por la red.
 El protocolo TCP/IP
