@@ -41,5 +41,3 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 <br>Se utilizó el modelo TCP en la capa  de transporte , debido a que se genera una comunicacion eficaz por un establecimiento, verificacion de datos y retransmisión<br>
 ### Protocolo HTTP
 <br>Sse utilizó el modelo HTTP o navegación web, debido que permite el acceso al contenido de la aplicacion online, desde la direccion de netflix.com, ademas conectando los otros protocolos generando una forma eficiente y estable para la familia el conectarse, navegar y ver el contenido de netflix de manera fluida.<br>
-Protocolos como TCP/IP en la comx}}unicación de datos y la navegación por la red.
-El protocolo TCP/IP
