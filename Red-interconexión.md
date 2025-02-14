@@ -31,7 +31,7 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 ### DNS (Sistema de nombres de dominio) 
 <br>Para poder administrar la resolución de los nombres de dominio se estableció el servidor DNS en la red LAN con cada dispositivo que esta conectado, ya que esta se tiene entendido con los nombres de dominio como netflix.com en las direcciones IP, esto permite a la familia de Anita y a ella acceder sin necesidad de validaciones y direcciones numericas, asimismo tener mayor facilidad para acceder a los servidores de netflix. Sin este servidor, seria complejo para la familia entrar ya que tendrian que acceder con configuraciones manuales con las direcciones IP.<br>
 ### DHCP (Protocolo de configuración dinámica de host).
- <br>Se implementó un servidor DHCP la cual automatiza la gestion de direcciones IP que estan dentro de la red, facilitando a la familia de Anita al asignar automaticamente la direccion IP, garantizando que cualquier dispositivo posean y que tengan netlfix este en una red adecuada, incluyendo la puerta de enlace y el servido de DNS, y esto garantiza que la familia de Anita carezca de inconvenientes de conectividad.<br>
+ <br>Se implementó un servidor DHCP la cual automatiza la gestion de direcciones IP que estan dentro de la red, facilitando a la familia de Anita al asignar automaticamente la direccion IP y tengan una configuracion de red adecuada de forma dinámica, garantizando que cualquier dispositivo posean y que tengan netlfix este en una red adecuada, también proporciona la puerta de enlace y el servido de DNS, y esto garantiza que la familia de Anita carezca de inconvenientes de conectividad a los servicios de web necesitados para entrar a netflix.<br>
 
-Protocolos y modelos:Protocolos como TCP/IP en la comunicación de datos y la navegación por la red.
+Protocolos y modelos:Protocolos como TCP/IP en la comx}}unicación de datos y la navegación por la red.
 El protocolo TCP/IP
