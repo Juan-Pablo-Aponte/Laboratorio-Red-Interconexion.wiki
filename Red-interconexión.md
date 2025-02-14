@@ -29,7 +29,7 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 ![Captura de pantalla 2025-02-13 195052](https://github.com/user-attachments/assets/f861ec3e-5c57-4731-97cd-afd505c2c80d)
 
 ### DNS (Sistema de nombres de dominio) 
-<br>Para poder administrar la resolución de los nombres de dominio se estableció el servidor DNS en la red LAN a con cada dispositivo que esta conectado, ya que esta se tiene entendido con los nombres de dominio como netflix.com en las direcciones IP, y esto permite a la familia de Anita y a ella acceder sin necesidad de validaciones y direcciones numericas, y tener mayor facilidad para acceder a los servidores de netflix. Sin este servidor, seria complejo para la familia entrar ya que tendrian que acceder con configuraciones manuales con las direcciones IP<br>
+<br>Para poder administrar la resolución de los nombres de dominio se estableció el servidor DNS en la red LAN con cada dispositivo que esta conectado, ya que esta se tiene entendido con los nombres de dominio como netflix.com en las direcciones IP, esto permite a la familia de Anita y a ella acceder sin necesidad de validaciones y direcciones numericas, asimismo tener mayor facilidad para acceder a los servidores de netflix. Sin este servidor, seria complejo para la familia entrar ya que tendrian que acceder con configuraciones manuales con las direcciones IP<br>
 ### DHCP (Protocolo de configuración dinámica de host).
  
 
