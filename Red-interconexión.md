@@ -8,8 +8,8 @@
 **nodos Periféricos:** servidor web, servidor DNS y servidor DCHP<br>
 ![image](https://github.com/user-attachments/assets/174cb726-ab4c-4872-954b-a4a70ec9af98)<br>
 **nodo central:** Switch ethernet 2960 que es un dispositivo conmutador independiente de configuración fija del cual se usa su conectividad Fast Ethernet.<br>
-![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)
-<br>**Gateway:**Se usa el router 1941 <br>
+![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
+**Gateway:** Se usa el router 1941 <br>
 ![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
 ## Tipos de red y topología de cada una
 ### Red Lan Hogar:
