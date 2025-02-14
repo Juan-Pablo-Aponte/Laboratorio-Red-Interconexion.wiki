@@ -13,9 +13,9 @@
 ![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
 ## Tipos de red y topología de cada una
 ### Red Lan Hogar:
-<br>Se encuentra en la casa de Anita y sus familiares,esta red la componen los nodos finales y router, dispositivos que se encuentran en esa casa, para la solución de este laboratorio se determino que la conexión entre estos dispositivos iba a ser para el computador personal con cable y para el laptop y celulares inalámbrica, se usaron varios celulares suponiendo que cada miembro de la familia de Anita tuviera uno.
+<br>Se encuentra en la casa de Anita y sus familiares,esta red la componen los nodos finales y router, dispositivos que se encuentran en esa casa, para la solución de este laboratorio se determino que la conexión entre estos dispositivos iba a ser para el computador personal con cable ethernet y para el laptop y celulares inalámbrica, se usaron varios celulares suponiendo que cada miembro de la familia de Anita tuviera uno.
 Se escogió conexión inalámbrica para los células y el laptop ya que son dispositivos diseñados para ser portátiles y la conexión inalámbrica permite la libertad de movimiento.
-El computador personal se conecto con cable ya que su libertad de movimiento no es una ventaja para este tipo de computadores como si lo pueden ser una velocidad de conexión mas estable y rápida porque el cable evita interferencias externas como paredes u otros dispositivos.<br>
+El computador personal se conecto con cable ethernet ya que su libertad de movimiento no es una ventaja para este tipo de computadores como si lo pueden ser una velocidad de conexión mas estable y rápida porque el cable evita interferencias externas como paredes u otros dispositivos.<br>
 
 **Topología Red Lan Hogar:** Se escogió una topología de estrella como mas adecuada ya que cada nodo final esta conectado al dispositivo centralizado que seria el router encargado de distribuir los datos a donde sea necesario ya sea de forma inalámbrica o por cable, finalmente este router es el puente para acceder a internet.
 ![image](https://github.com/user-attachments/assets/e1bf2512-a9b4-4606-bbc5-d1f2bfb15c9a)
