@@ -33,5 +33,13 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 ### DHCP (Protocolo de configuración dinámica de host).
  <br>Se implementó un servidor DHCP la cual automatiza la gestion de direcciones IP que estan dentro de la red, facilitando a la familia de Anita al asignar automaticamente la direccion IP y tengan una configuracion de red adecuada de forma dinámica, garantizando que cualquier dispositivo posean y que tengan netlfix este en una red adecuada, también proporciona la puerta de enlace y el servido de DNS, y esto garantiza que la familia de Anita carezca de inconvenientes de conectividad a los servicios de web necesitados para entrar a netflix.<br>
 
-Protocolos y modelos:Protocolos como TCP/IP en la comx}}unicación de datos y la navegación por la red.
+## Protocolos y Modelos de Comunicación 
+
+### Protocolo IP
+<br>Se utilizó el modelo IP en la capaa de red, debido que se encarga de orientar y enviar el envío de paquetes a su destino conveniente.<br>
+### Protocolo TCP
+<br>Se utilizó el modelo TCP en la capa  de transporte , debido a que se genera una comunicacion eficaz por un establecimiento, verificacion de datos y retransmisión<br>
+### Protocolo HTTP
+<br>Sse utilizó el modelo HTTP o navegación web, debido que permite el acceso al contenido de la aplicacion online, desde la direccion de netflix.com, ademas conectando los otros protocolos generando una forma eficiente y estable para la familia el conectarse, navegar y ver el contenido de netflix de manera fluida.<br>
+Protocolos como TCP/IP en la comx}}unicación de datos y la navegación por la red.
 El protocolo TCP/IP
