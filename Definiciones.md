@@ -1,1 +1,15 @@
-Elementos de una red
+- **Elementos para cada red**: Componentes necesarios para establecer y mantener una red, incluyendo dispositivos y cables.
+- **Nodos periféricos**: Dispositivos finales en una red, como computadoras, impresoras y teléfonos. 
+- **Nodo central**: Dispositivo principal en una red al que se conectan otros nodos.
+- **Conmutador**: Dispositivo de red que conecta múltiples dispositivos en una red local (LAN) y utiliza direcciones MAC para enviar datos al destino correcto.
+- **Router**: Dispositivo que conecta diferentes redes y dirige el tráfico de datos entre ellas utilizando direcciones IP.
+- **Servidor web**: Computadora que aloja sitios web y responde a las solicitudes de los navegadores para mostrar contenido web.
+- **Servidor DNS**: Sistema que traduce nombres de dominio legibles por humanos en direcciones IP numéricas que las computadoras pueden entender.
+- **Servidor DHCP**: Servidor que asigna automáticamente direcciones IP a dispositivos en una red para permitir su comunicación.
+- **Gateway**: Dispositivo que actúa como puente entre diferentes redes, permitiendo la comunicación entre ellas.
+- **Cable ethernet**: Cable físico utilizado para conectar dispositivos en una red mediante la transmisión de datos.
+- **Inalámbrica**: Tecnología que permite la comunicación de datos sin cables físicos.
+- **Topología de estrella**: Estructura de red donde todos los nodos están conectados a un nodo central, como un conmutador.
+- **Dominio de colisión**: Segmento de red donde los paquetes de datos pueden colisionar entre sí, afectando el rendimiento.
+- **Internet**: Es una red de redes
+- **Switch**: Utilizado para conectar dispositivos dentro de una red local.
