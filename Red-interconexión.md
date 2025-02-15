@@ -30,6 +30,7 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 ![image](https://github.com/user-attachments/assets/7b94dc49-6dab-43e1-923b-a00cb24e8047)
 <br>
 ### Red Wan:  
+<br> Esta red es la que que conecta las dos redes Lan ya que involucra dispositivos en grandes áreas geográficas que es un caso que se puede dar donde la casa de Anita queda lejos de la oficina de netflix que le provee el servicio web. 
 ![image](https://github.com/user-attachments/assets/3d231ab4-4206-4a92-883a-72438b7dc58e)
 
 ## Arquitecturas y Servicios
