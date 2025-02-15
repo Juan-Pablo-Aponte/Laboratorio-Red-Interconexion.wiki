@@ -12,7 +12,7 @@
 - **Topología de estrella**: Estructura de red donde todos los nodos están conectados a un nodo central, como un conmutador.
 - **Dominio de colisión**: Segmento de red donde los paquetes de datos pueden colisionar entre sí, afectando el rendimiento.
 - **Internet**: Es una red de redes
-- **Switch**: Utilizado para conectar dispositivos dentro de una red local.
+- **Switch**: Utilizado en la capa 2 para conectar dispositivos dentro de una red local y no transmitirlos a toda la red.
 - **Access Point**: Es el punto de acceso inalámbrico que concede la conexion de dispositivos wifi a una red cableada, creando una optima movilidad a los usuarios.
 - **Protocolo TCP/IP**: Protocolos que se encargan en generar una comunicación eficaz por un establecimiento, verificación de datos y retransmisión.
 - **Protocolo HTTP**: Este protocolo se encarga de permitir el acceso al contenido de la aplicación online, desde la ruta de acceso, ademas conectando los otros protocolos generando una forma eficiente y estable.
