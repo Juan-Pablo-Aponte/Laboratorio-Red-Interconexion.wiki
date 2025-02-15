@@ -1,5 +1,5 @@
 ## Elementos para cada red 
-### Red Lan Hogar:  
+### Red LAN Hogar:  
 **Nodos finales:** computador personal, computador portátil, teléfono inteligente 0, teléfono inteligente 1 y teléfono inteligente 2.<br>\
 ![image](https://github.com/user-attachments/assets/d6ab9fb8-3956-4125-a327-28311fe8221d)
 **<br>Access Point:** El acces point-pt permite que los dispositivos se conecten de forma inalámbrica a la red Lan cableada.<br>
@@ -9,10 +9,10 @@
 ![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
 **<br>Router:** Se usa el router 1941 como Gateway <br>
 ![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
-**<br>modem:** Se usa el modem DLS modem para convertir la señal del router a señales analógicas y así poder usar la estructura de telecomunicaciones y acceder a la red Wan.<br>
+**<br>Modem:** Se usa el modem DLS modem para convertir la señal del router a señales analógicas y así poder usar la estructura de telecomunicaciones y acceder a la red Wan.<br>
 ![image](https://github.com/user-attachments/assets/f391fbb9-083f-4336-a4c3-63ef7d99b2b6)
 <br>
-### Red Lan Oficina Netflix: 
+### Red LAN Oficina Netflix: 
 **nodos periféricos:** servidor web, servidor DNS y servidor DCHP<br>
 ![image](https://github.com/user-attachments/assets/174cb726-ab4c-4872-954b-a4a70ec9af98)<br>
 **nodo central:** Switch ethernet 2960 que es un dispositivo conmutador independiente de configuración fija del cual se usa su conectividad Fast Ethernet.<br>
@@ -20,7 +20,7 @@
 **Gateway:** Se usa el router 1941 <br>
 ![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
 ## Tipos de red y topología de cada una
-### Red Lan Hogar:
+### Red LAN Hogar:
 <br>Se encuentra en la casa de Anita y sus familiares, esta red la componen los nodos finales, él Access point, un switch, un router y un modem, dispositivos que se encuentran en esa casa, para la solución de este laboratorio se determino que la conexión entre estos dispositivos iba a ser para el computador personal con cable ethernet y para el laptop y celulares inalámbrica, se usaron varios celulares suponiendo que cada miembro de la familia de Anita tuviera uno.
 
 Se escogió conexión inalámbrica para los células y el laptop ya que son dispositivos diseñados para ser portátiles y la conexión inalámbrica permite la libertad de movimiento. El computador personal se conecto con cable ethernet ya que su libertad de movimiento no es una ventaja para este tipo de computadores como si lo pueden ser una velocidad de conexión mas estable y rápida porque el cable evita interferencias externas como paredes u otros dispositivos. 
@@ -32,10 +32,10 @@ Finalmente, el modem cumple la función de convertir la señal digital provenien
 **Topología Red LAN Hogar:** Se escogió una topología de estrella para conectar de forma inalámbrica los teléfonos inteligentes y el computador portátil al Access point ya que cada uno de estos nodos periféricos tiene la necesidad de acceder a la red ethernet de la casa y el Access point se los puede permitir, la siguiente topología esta entre el Access point, el computador personal y el switch donde también se escogió una topología de estrella ya que tanto el Access point como el computador portátil cuentan con puerto ethernet por lo que se pueden conectar a un switch el cual esta conectado de forma troncal a la red Lan cableada de la casa, este switch se conecta de forma troncal al router y el router de forma troncal al modem.<br>
 ![image](https://github.com/user-attachments/assets/a3644d23-2f37-4208-930c-08db16b4cb31)
 
-### Red Lan Oficina Netflix:  
+### Red LAN Oficina Netflix:  
 <br> Para Implementar el servicio de netflix se estableció una oficina que funciona a distancia de la casa de Anita la cual contiene tres servidores
 donde el servidor web contiene la pagina web de netflix y todos su servicios, el servidor DNS permite que el cliente pueda acceder a netflix por su nombre sin saber su dirección ip  y el servidor DHCP asigna una dirección ip dinámicamente a cada nodo final de la casa de Anita que quiera acceder a la red. Adicionalmente se usa un switch en esta red para que maneje los dominios de colisión que pueden generar los servidores y genera un único dominio de colisión que se le envía al router para que los servidores puedan acceder a internet.
-<br>**Topología Red Lan Oficina Netflix:** Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
+<br>**Topología Red LAN Oficina Netflix:** Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
 ![image](https://github.com/user-attachments/assets/7b94dc49-6dab-43e1-923b-a00cb24e8047)
 <br>
 ## Red WAN e Internet  
