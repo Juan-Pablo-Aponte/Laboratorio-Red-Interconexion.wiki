@@ -1,6 +1,6 @@
-- **Elementos para cada red**: Componentes necesarios para establecer y mantener una red, incluyendo dispositivos y cables.
-- **Nodos periféricos**: Dispositivos finales en una red, como computadoras, impresoras y teléfonos. 
-- **Nodo central**: Dispositivo principal en una red al que se conectan otros nodos.
+- **Elementos para cada red**: Componentes necesarios para establecer y mantener una red, incluyendo dispositivos, routers, switches y cables.
+- **Nodos periféricos**: Dispositivos finales en una red, como computadoras, impresoras y teléfonos, que necesitan un suministro de la red para pdoer comunicar los datos entre si u otros servicios.
+- **Nodo central**: Dispositivo principal en una red al que se conectan otros nodos, puede ser un switch, router o access point.
 - **Conmutador**: Dispositivo de red que conecta múltiples dispositivos en una red local (LAN) y utiliza direcciones MAC para enviar datos al destino correcto.
 - **Router**: Dispositivo que conecta diferentes redes y dirige el tráfico de datos entre ellas utilizando direcciones IP.
 - **Servidor web**: Computadora que aloja sitios web y responde a las solicitudes de los navegadores para mostrar contenido web.
@@ -13,3 +13,12 @@
 - **Dominio de colisión**: Segmento de red donde los paquetes de datos pueden colisionar entre sí, afectando el rendimiento.
 - **Internet**: Es una red de redes
 - **Switch**: Utilizado para conectar dispositivos dentro de una red local.
+- **Access Point**: Es el punto de acceso inalámbrico que concede la conexion de dispositivos wifi a una red cableada, creando una optima movilidad a los usuarios.
+- **Protocolo TCP/IP**: Protocolos que se encargan en generar una comunicación eficaz por un establecimiento, verificación de datos y retransmisión.
+- **Protocolo HTTP**: Este protocolo se encarga de permitir el acceso al contenido de la aplicación online, desde la ruta de acceso, ademas conectando los otros protocolos generando una forma eficiente y estable.
+- **LAN**: Es la red local que conecta con los dispositivos como casa u oficina, donde se comunican los datos con los que solo tengan acceso a esa ubicación.
+- **WAN**: Es la red que interconecta y amplía la comunicación de las redes LAN ampliando su distancia, con enlaces públicos y/o privados.
+- **Modem**: Es un dispositivo que se encarga de las señales analogicas donde se transmiten los datos desde una fibra optica o diferentes líneas para tener acceso a internet. 
+- **Dirección MAC**: Utilizado para identificar cada interfaz de red en cualquier dispositivo que se utilice en la capa de enlace de los datos en la red local LAN. 
+
+
