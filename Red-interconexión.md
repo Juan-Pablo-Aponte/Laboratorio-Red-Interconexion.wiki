@@ -29,6 +29,7 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 <br>**Topología Red Lan Oficina Netflix:** Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
 ![image](https://github.com/user-attachments/assets/7b94dc49-6dab-43e1-923b-a00cb24e8047)
 <br>
+### Red Wan:  
 ![image](https://github.com/user-attachments/assets/3d231ab4-4206-4a92-883a-72438b7dc58e)
 
 ## Arquitecturas y Servicios
