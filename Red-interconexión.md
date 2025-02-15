@@ -3,8 +3,10 @@
 **nodos finales:** computador personal, computador portátil, teléfono inteligente 0, teléfono inteligente 1 y teléfono inteligente 2.<br>\
 ![image](https://github.com/user-attachments/assets/d6ab9fb8-3956-4125-a327-28311fe8221d)
 **<br>Acces Point:** router inalámbrico de banda ancha WRT300N que es un dispositivo que funciona como gateway,un punto de acceso, un conmutador y un ruteador.<br>
-![image](https://github.com/user-attachments/assets/fe3a97a9-e966-42ce-a123-0519bdac649a)<br>
-**<br>Switch:**
+![image](https://github.com/user-attachments/assets/c5b5826a-36c0-42b3-b6a1-2a6be7f6c297)
+<br>
+**<br>Switch:** Switch ethernet 2960 que es un dispositivo conmutador independiente de configuración fija del cual se usa su conectividad Fast Ethernet.<br>
+![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
 **<br>Router:**
 **<br>modem:**
 ### Red Lan Oficina Netflix: 
