@@ -34,10 +34,36 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 <br>**Topología Red Lan Oficina Netflix:** Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
 ![image](https://github.com/user-attachments/assets/7b94dc49-6dab-43e1-923b-a00cb24e8047)
 <br>
-### Red Wan:  
-<br> Esta red es la que que conecta las dos redes Lan ya que involucra dispositivos en grandes áreas geográficas que es un caso que se puede dar donde la casa de Anita queda lejos de la oficina de netflix que le provee el servicio web.<br>
-**Topología Red Wan:**<br>
+## Red WAN e Internet  
 
+Una **WAN (Wide Area Network)** es una red de área amplia que conecta múltiples redes locales (**LANs**) a través de grandes distancias, utilizando infraestructuras de telecomunicaciones como **fibra óptica, enlaces satelitales y redes troncales de ISP**.  
+
+El **Internet** es la mayor red WAN del mundo, interconectando dispositivos y servidores a nivel global mediante protocolos como **TCP/IP**. En una simulación de **Cisco Packet Tracer**, utilizamos una nube, permitiendo la comunicación entre redes locales y servicios externos como **servidores web, DNS y VPNs**.  
+
+## Topología de Internet  
+
+Internet puede entenderse como una **gran red de malla**, donde miles de routers se interconectan para permitir la comunicación entre dispositivos en todo el mundo.  
+
+### Estructura básica  
+1. **Routers principales (Backbone de Internet)**  
+   - Son routers de alto rendimiento conectados entre sí en una topología de **malla**.  
+   - Estos routers forman la base de Internet y están gestionados por grandes proveedores de red.  
+
+2. **Routers intermedios (Proveedores de Internet - ISP)**  
+   - Reciben datos de los routers principales y los distribuyen a redes más pequeñas.  
+   - Conectan ciudades, países y regiones a la infraestructura global.  
+
+3. **Routers locales (Redes domésticas y empresariales)**  
+   - Se encuentran en casas, oficinas y centros de datos.  
+   - Se conectan a los routers de los ISP para acceder a Internet.  
+
+### Funcionamiento  
+- Cuando un dispositivo (PC, teléfono, etc.) envía datos, estos pasan por una serie de **routers** que determinan la mejor ruta para llegar a su destino.  
+- Los routers utilizan protocolos como **BGP (Border Gateway Protocol)** para decidir por dónde enviar los paquetes de datos.  
+- La topología de **malla** permite que si un enlace falla, los datos puedan viajar por otra ruta alternativa.  
+
+
+Para nuestra simulación en **Cisco Packet Tracer**, utilizamos una **nube** para representar el funcionamiento de Internet de una manera más sencilla.  
 ![image](https://github.com/user-attachments/assets/3d231ab4-4206-4a92-883a-72438b7dc58e)
 
 ## Arquitecturas y Servicios
