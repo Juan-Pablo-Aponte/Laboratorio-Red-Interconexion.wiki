@@ -66,4 +66,87 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 **Capa de interfaz de red:** Esta capa es la que establece la comunicación entre los dispositivos utilizados en la red local y también en las direcciones físicas, en este caso el router, switch y los dispositivos incluidos tienen direcciones MAC, donde asocia los equipos en la red local. En esta capa también son esenciales el ethernet y wifi, ya que son los que transmiten la información de manera inalámbrica o conectada directamente.
 
 **Capa física:** Esta capa establece los medios de comunicación de los datos, en este caso se usa el ethernet con la pc que se utiliza que se conecta directamente al router, y wifi que es la forma inalámbrica y que puede ser optima por la cantidad de dispositivos que se conectan.
+# Configuración en Packet Tracer
+
+Se han definido dos redes LAN con las siguientes direcciones:
+
+- **Red de la casa de Anita:** `172.16.32.0/24`
+- **Red de Netflix:** `192.24.75.0/24`
+
+Ambas redes están conectadas a Internet mediante routers, representado en la simulación por una nube de Packet Tracer. Esta nube simula la conexión entre las dos redes a través de Internet:
+
+- **Casa de Anita:** La conexión a Internet se realiza a través de una línea telefónica, que es convertida a Ethernet mediante un módem.
+- **Netflix:** La conexión se establece directamente por cable Ethernet.
+
+Para permitir la comunicación entre ambas redes, se configuró **ruteo estático**, lo que garantiza la conectividad entre los dispositivos de cada segmento.
+
+## Red de la casa de Anita
+
+- **Gateway:** `172.16.32.1` (Interfaz `Gig0/0` del router)
+- **Conexión a Internet:** `10.0.0.1` (Interfaz `Gig0/1` del router)
+- **Asignación de IPs:** Se utilizó **DHCP** para asignar direcciones IP dinámicamente a los dispositivos.
+- **Conectividad:**
+  - **Dispositivos cableados:** Conectados a través de un switch.
+  - **Dispositivos inalámbricos:** Conectados a través de un **Access Point**.
+
+## Red de Netflix
+
+- **Gateway:** `192.24.75.1` (Interfaz `Gig0/1` del router)
+- **Conexión a Internet:** `10.0.0.2` (Interfaz `Gig0/0` del router)
+- **Servidores con IPs fijas:**
+  - **Web Server:** `192.24.75.2`
+  - **DNS Server:** `192.24.75.3`
+  - **DHCP Server:** `192.24.75.4`
+
+### 1. Configuración del Servidor DHCP  
+Para automatizar la asignación de direcciones IP en la red de Anita, se configuró un **servidor DHCP** en **Cisco Packet Tracer**:  
+
+#### **Pasos de Configuración**  
+1. Se creó un nuevo **pool de direcciones IP** con los siguientes parámetros:  
+   - **Nombre del Pool:** `CasaAnita`  
+   - **Red:** `192.168.1.0 /24`  
+   - **Rango de IPs Asignables:** `192.168.1.100 - 192.168.1.200`  
+   - **Gateway:** `192.168.1.1` (IP del router)  
+   - **DNS Server:** `192.168.1.2`  
+2. Se activó el servicio DHCP y los dispositivos de la red comenzaron a obtener direcciones IP dinámicamente.  
+![image](https://github.com/user-attachments/assets/9f9a708b-945c-4782-9647-46c42708bcb6)
+
+**Resultado:** Todos los dispositivos conectados a la red de Anita recibieron una dirección IP automáticamente, evitando configuraciones manuales.  
+
+---
+
+### 2. Configuración del Servidor DNS  
+El **servidor DNS** se configuró para permitir la resolución de nombres de dominio, como `www.netflix.com`, a su dirección IP correspondiente.  
+
+#### **Pasos de Configuración**  
+1. Se agregó una nueva entrada:  
+   - **Nombre de Dominio:** `www.netflix.com`  
+   - **Dirección IP del Servidor de Netflix:** `172.16.0.10`  
+2. Se activó el servicio DNS.  
+![image](https://github.com/user-attachments/assets/ea8cd2fe-d0e0-45f8-8962-38079fdaa19d)
+
+
+
+
+**Resultado:** Cuando un dispositivo en la red de Anita solicitaba acceder a `www.netflix.com`, el servidor DNS le devolvía la IP correcta, permitiendo el acceso al contenido.  
+
+---
+
+### 3. Configuración del Servidor Web  
+Para simular el acceso a la página de **Netflix**, se configuró un **servidor web** que almacenaba y entregaba la página web cuando un usuario intentaba acceder a `www.netflix.com`.  
+
+#### **Pasos de Configuración**   
+1. Se activó el servicio **HTTP** y **HTTPS**.  
+2. Se creó un archivo HTML simple en la sección **Web Server** con la estructura básica de la página de inicio de Netflix.  
+![image](https://github.com/user-attachments/assets/dfa012a1-3577-4cf5-9e81-680e00597a00)
+
+
+**Resultado:**  
+- Cuando Anita ingresaba `www.netflix.com` en su navegador, el servidor DNS traducía el dominio a la IP `172.16.0.10`.  
+- Luego, su navegador realizaba una petición al **servidor web**, que respondía con la página de inicio de Netflix.  
+
+
+
+
+
 
