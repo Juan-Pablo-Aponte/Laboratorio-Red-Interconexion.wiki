@@ -7,9 +7,9 @@
 <br>
 **<br>Switch:** Switch ethernet 2960 que es un dispositivo conmutador independiente de configuración fija del cual se usa su conectividad Fast Ethernet.<br>
 ![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
-**<br>Router:** Se usa el router 1941 para <br>
+**<br>Router:** Se usa el router 1941 para para conectar la red Lan al internet <br>
 ![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
-**<br>modem:**<br>
+**<br>modem:** Se usa el modem DLS modem para convertir la señal del router a señales analógicas y así poder usar la estructura de telecomunicaciones y acceder a ka red Wan.<br>
 ![image](https://github.com/user-attachments/assets/f391fbb9-083f-4336-a4c3-63ef7d99b2b6)
 <br>
 ### Red Lan Oficina Netflix: 
