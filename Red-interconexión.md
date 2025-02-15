@@ -1,8 +1,8 @@
 ## Elementos para cada red 
 ### Red Lan Hogar:  
-**nodos periféricos:** computador personal, computador portátil, teléfono inteligente 0, teléfono inteligente 1 y teléfono inteligente 2.<br>\
+**nodos finales:** computador personal, computador portátil, teléfono inteligente 0, teléfono inteligente 1 y teléfono inteligente 2.<br>\
 ![image](https://github.com/user-attachments/assets/d6ab9fb8-3956-4125-a327-28311fe8221d)
-**<br>nodo central:** router inalámbrico de banda ancha WRT300N que es un dispositivo que funciona como gateway,un punto de acceso, un conmutador y un ruteador.<br>
+**<br>Acces Point:** router inalámbrico de banda ancha WRT300N que es un dispositivo que funciona como gateway,un punto de acceso, un conmutador y un ruteador.<br>
 ![image](https://github.com/user-attachments/assets/fe3a97a9-e966-42ce-a123-0519bdac649a)<br>
 ### Red Lan Oficina Netflix: 
 **nodos periféricos:** servidor web, servidor DNS y servidor DCHP<br>
