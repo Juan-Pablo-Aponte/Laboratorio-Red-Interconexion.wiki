@@ -9,7 +9,9 @@
 ![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
 **<br>Router:** Se usa el router 1941 para <br>
 ![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
-**<br>modem:**
+**<br>modem:**<br>
+![image](https://github.com/user-attachments/assets/f391fbb9-083f-4336-a4c3-63ef7d99b2b6)
+<br>
 ### Red Lan Oficina Netflix: 
 **nodos periféricos:** servidor web, servidor DNS y servidor DCHP<br>
 ![image](https://github.com/user-attachments/assets/174cb726-ab4c-4872-954b-a4a70ec9af98)<br>
