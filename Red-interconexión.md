@@ -21,15 +21,18 @@ Se escogió conexión inalámbrica para los células y el laptop ya que son disp
 El computador personal se conecto con cable ethernet ya que su libertad de movimiento no es una ventaja para este tipo de computadores como si lo pueden ser una velocidad de conexión mas estable y rápida porque el cable evita interferencias externas como paredes u otros dispositivos.<br>
 
 **Topología Red Lan Hogar:** Se escogió una topología de estrella como mas adecuada ya que cada nodo final esta conectado al dispositivo centralizado que seria el router encargado de distribuir los datos a donde sea necesario ya sea de forma inalámbrica o por cable, finalmente este router es el puente para acceder a internet.
-![image](https://github.com/user-attachments/assets/e1bf2512-a9b4-4606-bbc5-d1f2bfb15c9a)
+![image](https://github.com/user-attachments/assets/a3644d23-2f37-4208-930c-08db16b4cb31)
+
 ### Red Lan Oficina Netflix:  
 <br> Para Implementar el servicio de netflix se estableció una oficina que funciona a distancia de la casa de Anita la cual contiene tres servidores
 donde el servidor web contiene la pagina web de netflix y todos su servicios, el servidor DNS permite que el cliente pueda acceder a netflix por su nombre sin saber su dirección ip  y el servidor DHCP asigna una dirección ip dinámicamente a cada nodo final de la casa de Anita que quiera acceder a la red. Adicionalmente se usa un switch en esta red para que maneje los dominios de colisión que pueden generar los servidores y genera un único dominio de colisión que se le envía al router para que los servidores puedan acceder a internet.
 <br>**Topología Red Lan Oficina Netflix:** Se escogió una topología de estrella como mas adecuada donde cada servidor es un nodo periférico y se conecta al switch el cual es el nodo central en nuestra red el cual se implemento para reducir colisiones por lo que es un intermediario útil entre los servidores y el Gateway.<br>
 ![image](https://github.com/user-attachments/assets/3436e9b9-e048-4b63-817e-43bcd5b82514)<br>
+![image](https://github.com/user-attachments/assets/3d231ab4-4206-4a92-883a-72438b7dc58e)
 
 ## Arquitecturas y Servicios
-![Captura de pantalla 2025-02-13 195052](https://github.com/user-attachments/assets/f861ec3e-5c57-4731-97cd-afd505c2c80d)
+![image](https://github.com/user-attachments/assets/ee61fd19-3c43-4529-a761-fcad78c3857b)
+
 
 ### DNS (Sistema de nombres de dominio) 
 <br>Para poder administrar la resolución de los nombres de dominio se estableció el servidor DNS en la red LAN con cada dispositivo que esta conectado, ya que esta se tiene entendido con los nombres de dominio como netflix.com en las direcciones IP, esto permite a la familia de Anita y a ella acceder sin necesidad de validaciones y direcciones numericas, asimismo tener mayor facilidad para acceder a los servidores de netflix. Sin este servidor, seria complejo para la familia entrar ya que tendrian que acceder con configuraciones manuales con las direcciones IP.<br>
