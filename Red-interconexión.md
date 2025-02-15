@@ -50,8 +50,8 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
  <br>Se implementó un servidor DHCP la cual automatiza la gestion de direcciones IP que estan dentro de la red, facilitando a la familia de Anita al asignar automaticamente la direccion IP y tengan una configuracion de red adecuada de forma dinámica, garantizando que cualquier dispositivo posean y que tengan netlfix este en una red adecuada, también proporciona la puerta de enlace y el servido de DNS, y esto garantiza que la familia de Anita carezca de inconvenientes de conectividad a los servicios de web necesitados para entrar a netflix.<br>
 
 ## Protocolos y Modelos de Comunicación 
-### Protocolo TCP
-<br>Este modelo TCP en la capa de transporte, se encarga en generar una comunicación eficaz por un establecimiento, verificación de datos y retransmisión<br>
+### Protocolo TCP/IP
+<br>Este modelo TCP/IP se encarga en generar una comunicación eficaz por un establecimiento, verificación de datos y retransmisión<br>
 ### Protocolo IP
 <br>Este modelo IP en la capa de red, se encarga de orientar y enviar el envío de paquetes a su destino conveniente.<br>
 ### Protocolo HTTP
