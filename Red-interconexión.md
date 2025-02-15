@@ -57,13 +57,13 @@ donde el servidor web contiene la pagina web de netflix y todos su servicios, el
 ### Protocolo HTTP
 <br>Este modelo HTTP o navegación web, se encarga de permitir el acceso al contenido de la aplicación online, desde la dirección de netflix.com, ademas conectando los otros protocolos generando una forma eficiente y estable para la familia el conectarse, navegar, y ver el contenido de netflix de manera fluida.<br>
 
-**capa de aplicación:**/ Esta capa consiste en la interacción que se hace usuario y aplicación, donde esta la comunicación directamente con los servicios de la red, en este capa se toman en cuenta los protocolos HTTP, DNS, DHCP, que crea un proceso optimo para el usuario la comunicación con los servicios de la red.
+**Capa de aplicación:** Esta capa consiste en la interacción que se hace usuario y aplicación, donde esta la comunicación directamente con los servicios de la red, en este capa se toman en cuenta los protocolos HTTP, DNS, DHCP, que crea un proceso optimo para el usuario la comunicación con los servicios de la red.
 
-**capa de transporte:**/ Esta capa establece la seguridad de el usuario al comunicarse con los servidores de internet, donde es esencial el protocolo de TC, donde suministra una navegación segura y sin errores para poder navegar de forma fluida.
+**Capa de transporte:** Esta capa establece la seguridad de el usuario al comunicarse con los servidores de internet, donde es esencial el protocolo de TCP, donde suministra una navegación segura y sin errores para poder navegar de forma fluida.
 
-**capa de red:**/ Esta capa utiliza el protocolo IP para autorizar y asignar direcciones para cada dispositivo que se conecte y se envié de la mejor forma la información, además se comunica con servidores como el DNS.
+**capa de red:** Esta capa utiliza el protocolo IP para autorizar y asignar direcciones para cada dispositivo que se conecte y se envié de la mejor forma la información, además se comunica con servidores como el DNS.
 
-**capa de interfaz de red:**/ Esta capa es la que establece la comunicación entre los dispositivos utilizados en la red local y también en las direcciones físicas, en este caso el router, switch y los dispositivos incluidos tienen direcciones MAC, donde asocia los equipos en la red local. En esta capa también son esenciales el ethernet y wifi, ya que son los que transmiten la información de manera inalámbrica o conectada directamente.
+**Capa de interfaz de red:** Esta capa es la que establece la comunicación entre los dispositivos utilizados en la red local y también en las direcciones físicas, en este caso el router, switch y los dispositivos incluidos tienen direcciones MAC, donde asocia los equipos en la red local. En esta capa también son esenciales el ethernet y wifi, ya que son los que transmiten la información de manera inalámbrica o conectada directamente.
 
-**capa física:**/ Esta capa establece los medios de comunicación de los datos, en este caso se usa el ethernet con la pc que se utiliza que se conecta directamente al router, y wifi que es la forma inalámbrica y que puede ser optima por la cantidad de dispositivos que se conectan.
+**Capa física:** Esta capa establece los medios de comunicación de los datos, en este caso se usa el ethernet con la pc que se utiliza que se conecta directamente al router, y wifi que es la forma inalámbrica y que puede ser optima por la cantidad de dispositivos que se conectan.
 
