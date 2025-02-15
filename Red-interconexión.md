@@ -7,7 +7,8 @@
 <br>
 **<br>Switch:** Switch ethernet 2960 que es un dispositivo conmutador independiente de configuración fija del cual se usa su conectividad Fast Ethernet.<br>
 ![image](https://github.com/user-attachments/assets/8e082814-6df2-488a-8474-c60795d2f30c)<br>
-**<br>Router:**
+**<br>Router:** Se usa el router 1941 para <br>
+![image](https://github.com/user-attachments/assets/7ad5ecb7-abd6-494d-89f2-16741ecb8b8b)<br>
 **<br>modem:**
 ### Red Lan Oficina Netflix: 
 **nodos periféricos:** servidor web, servidor DNS y servidor DCHP<br>
